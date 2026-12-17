@@ -190,6 +190,7 @@ jobs:
           printf %s "$P" | base64 -d > /tmp/fixes.patch
           wc -c /tmp/fixes.patch
           test -s /tmp/fixes.patch || { echo "PATCH PAYLOAD EMPTY - aborting"; exit 1; }
+          cd src
           patch -p1 --batch --fuzz=0 < /tmp/fixes.patch
           if ! grep -qF "0.458 * f64::from(lunge_level)" crates/pumpkin-core/src/item/items/spear.rs; then echo "CANARY MISS: lunge 0.458"; exit 1; fi
           if ! grep -qF "let max_reach = max_reach.max(4.5)" crates/pumpkin-core/src/item/items/spear.rs; then echo "CANARY MISS: reach 4.5"; exit 1; fi
