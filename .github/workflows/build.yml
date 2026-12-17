@@ -1,0 +1,51 @@
+name: Build Pumpkin (patch set)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 120
+    steps:
+      - name: Download Pumpkin source
+        run: |
+          curl -L --fail -o pumpkin.tar.gz "https://api.github.com/repos/Pumpkin-MC/Pumpkin/tarball/0.3.0%2B26.4-26.70"
+          mkdir -p src
+          tar -xzf pumpkin.tar.gz -C src --strip-components=1
+
+      - name: Apply all local fixes
+        run: |
+          set -e
+          P=""
+          P="${P}LS0tIGEvY3JhdGVzL3B1bXBraW4tY29yZS9zcmMvaXRlbS9pdGVtcy9zcGVhci5ycworKysgYi9jcmF0ZXMvcHVtcGtpbi1jb3JlL3NyYy9pdGVtL2l0ZW1zL3NwZWFyLnJzCkBAIC0xOSw3ICsxOSw3IEBACiB1c2UgcHVtcGtpbl9kYXRhOjplbnRpdHk6OntFbnRpdHlTdGF0dXMsIEVudGl0eVR5cGV9OwogdXNlIHB1bXBraW5fZGF0YTo6aXRlbTo6SXRlbTsKIHVzZSBwdW1wa2luX2RhdGE6Oml0ZW1fc3RhY2s6Okl0ZW1TdGFjazsKLXVzZSBwdW1wa2luX2RhdGE6OnNvdW5kOjpTb3VuZENhdGVnb3J5OwordXNlIHB1bXBraW5fZGF0YTo6c291bmQ6OntTb3VuZCwgU291bmRDYXRlZ29yeX07CiB1c2UgcHVtcGtpbl9kYXRhOjp0YWc6OlRhZ2dhYmxlOwogdXNlIHB1bXBraW5fZGF0YTo6e0VuY2hhbnRtZW50LCB0YWd9OwogdXNlIHB1bXBraW5fcHJvdG9jb2w6OmJlZHJvY2s6OnNlcnZlcjo6YWN0b3JfZXZlbnQ6OkFjdG9yRXZlbnRJRDsKQEAgLTg1LDcgKzg1LDEyIEBACiAgICAgICAgIGxldCB0cHMgPSBmNjQ6OmZyb20oc2VydmVyLmJhc2ljX2NvbmZpZy50cHMpOwogICAgICAgICBsZXQgYXR0YWNrX2RlbGF5ID0gdHBzIC8gU2VsZjo6YXR0YWNrX3NwZWVkKHBsYXllciwgc3RhY2spOwogICAgICAgICBsZXQgZWxhcHNlZCA9IGY2NDo6ZnJvbShwbGF5ZXIubGFzdF9hdHRhY2tlZF90aWNrcy5sb2FkKE9yZGVyaW5nOjpBY3F1aXJlKSk7Ci0gICAgICAgIGlmIGVsYXBzZWQgKyA1LjAgPCBhdHRhY2tfZGVsYXkgeworICAgICAgICAvLyBMdW5nZTogdGhlIGF0dGFjayBjb29sZG93biBvbmx5IGdhdGVzIHRoZSBkYW1hZ2UgcGFydCBvZiBhIGphYiwgc28gYSBzcGVhcgorICAgICAgICAvLyB3aXRoIEx1bmdlIG1heSBkYXNoIGFnYWluIGltbWVkaWF0ZWx5LgorICAgICAgICBsZXQgaGFzX2x1bmdlID0gc3RhY2sKKyAgICAgICAgICAgIC5nZXRfZGF0YV9jb21wb25lbnQ6OjxFbmNoYW50bWVudHNJbXBsPigpCisgICAgICAgICAgICAuaXNfc29tZV9hbmQofGV8IGUuZW5jaGFudG1lbnQuaXRlcigpLmFueSh8KGVuLCBfKXwgKiplbiA9PSBFbmNoYW50bWVudDo6TFVOR0UpKTsKKyAgICAgICAgaWYgIWhhc19sdW5nZSAmJiBlbGFwc2VkICsgNS4wIDwgYXR0YWNrX2RlbGF5IHsKICAgICAgICAgICAgIHJldHVybjsKICAgICAgICAgfQogCkBAIC0xMjUsNiArMTMwLDM1IEBACiAgICAgICAgIGlmIGxldCBTb21lKHNvdW5kKSA9IHBpZXJjaW5nLnNvdW5kLmFzX3JlZigpIHsKICAgICAgICAgICAgIHdvcmxkLnBsYXlfc291bmRfZXZlbnRfZXhwZWN0KHBsYXllciwgc291bmQsIFNvdW5kQ2F0ZWdvcnk6OlBsYXllcnMsICZwb3NpdGlvbik7CiAgICAgICAgIH0KKyAgICAgICAgLy8gTHVuZ2UgKHZhbmlsbGEpOiAwLjQ1OCBibG9ja3MvdGljayBwZXIgbGV2ZWwsIHB1cmVseSBob3Jpem9udGFsLCB2ZXJ0aWNhbCBtb3Rpb24KKyAgICAgICAgLy8gaXMgbGVmdCBhbG9uZS4gTmVlZHMgNyBodW5nZXIgKHNwcmludCBsZXZlbCkgYW5kIGNvc3Rz"
+          P="${P}IDQgeCBsZXZlbCBleGhhdXN0aW9uLgorICAgICAgICBpZiBsZXQgU29tZShlbmNoYW50bWVudHMpID0gc3RhY2suZ2V0X2RhdGFfY29tcG9uZW50Ojo8RW5jaGFudG1lbnRzSW1wbD4oKSB7CisgICAgICAgICAgICBmb3IgKGVuY2hhbnRtZW50LCBsZXZlbCkgaW4gZW5jaGFudG1lbnRzLmVuY2hhbnRtZW50Lml0ZXIoKSB7CisgICAgICAgICAgICAgICAgaWYgKiplbmNoYW50bWVudCAhPSBFbmNoYW50bWVudDo6TFVOR0UgeworICAgICAgICAgICAgICAgICAgICBjb250aW51ZTsKKyAgICAgICAgICAgICAgICB9CisgICAgICAgICAgICAgICAgaWYgcGxheWVyLmdldF9mb29kX2xldmVsKCkgPCA3IHsKKyAgICAgICAgICAgICAgICAgICAgYnJlYWs7CisgICAgICAgICAgICAgICAgfQorICAgICAgICAgICAgICAgIGxldCBsdW5nZV9sZXZlbCA9IGkzMjo6ZnJvbSgqbGV2ZWwpLmNsYW1wKDEsIDMpOworICAgICAgICAgICAgICAgIGxldCAoeWF3LCBfKSA9IHBsYXllci5yb3RhdGlvbigpOworICAgICAgICAgICAgICAgIGxldCB5YXdfcmFkID0gZjY0Ojpmcm9tKHlhdykudG9fcmFkaWFucygpOworICAgICAgICAgICAgICAgIGxldCBzcGVlZCA9IDAuNDU4ICogZjY0Ojpmcm9tKGx1bmdlX2xldmVsKTsKKyAgICAgICAgICAgICAgICBsZXQgY3VycmVudCA9IHBsYXllci5saXZpbmdfZW50aXR5LmVudGl0eS52ZWxvY2l0eS5sb2FkKCk7CisgICAgICAgICAgICAgICAgcGxheWVyLmxpdmluZ19lbnRpdHkuZW50aXR5LnNldF92ZWxvY2l0eShWZWN0b3IzOjpuZXcoCisgICAgICAgICAgICAgICAgICAgIC15YXdfcmFkLnNpbigpICogc3BlZWQsCisgICAgICAgICAgICAgICAgICAgIGN1cnJlbnQueSwKKyAgICAgICAgICAgICAgICAgICAgeWF3X3JhZC5jb3MoKSAqIHNwZWVkLAorICAgICAgICAgICAgICAgICkpOworICAgICAgICAgICAgICAgIHBsYXllci5hZGRfZXhoYXVzdGlvbigoNC4wICogZjY0Ojpmcm9tKGx1bmdlX2xldmVsKSkgYXMgZjMyKTsKKyAgICAgICAgICAgICAgICBsZXQgc291bmQgPSBtYXRjaCBsdW5nZV9sZXZlbCB7CisgICAgICAgICAgICAgICAgICAgIDEgPT4gU291bmQ6Okl0ZW1TcGVhckx1bmdlMSwKKyAgICAgICAgICAgICAgICAgICAgMiA9PiBTb3VuZDo6SXRlbVNwZWFyTHVuZ2UyLAorICAgICAgICAgICAgICAgICAgICBfID0+IFNvdW5kOjpJdGVtU3BlYXJMdW5nZTMsCisgICAgICAgICAgICAgICAgfTsKKyAgICAgICAgICAgICAgICB3b3JsZC5wbGF5X3NvdW5kKHNvdW5kLCBTb3VuZENhdGVnb3J5OjpQbGF5ZXJzLCAmcG9zaXRpb24pOworICAgICAgICAgICAgfQorICAgICAgICB9CiAgICAgICAgIHBsYXllci5zd2luZ19oYW5kKEhhbmQ6OlJpZ2h0LCBmYWxzZSk7CiAgICAgfQogCkBAIC02MDMsNiArNjM3LDkgQEAKICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICB9LAogICAgICAgICApOworICAgICAgICAvLyBWYW5pbGxhIHNwZWFyIHJlYWNoIGlzIDIuMCB0byA0LjUgYmxvY2tzIHdpdGgg"
+          P="${P}YSAwLjI1IGhpdGJveCBtYXJnaW47IG5ldmVyIGxldCBhCisgICAgICAgIC8vIGxvd2VyIGRhdGEtZGVmaW5lZCByZWFjaCBzaHJpbmsgdGhlIHN0YWIgKGF0dHJpYnV0ZS1zd2FwIGV4cGxvaXQpLgorICAgICAgICBsZXQgbWF4X3JlYWNoID0gbWF4X3JlYWNoLm1heCg0LjUpOwogICAgICAgICBsZXQgZnJvbSA9IGV5ZS5hZGQoJihsb29rICogbWluX3JlYWNoKSk7CiAgICAgICAgIGxldCBmb3J3YXJkID0ga25vd25fbW92ZW1lbnQuZG90KCZsb29rKS5tYXgoMC4wKTsKICAgICAgICAgbGV0IG11dCB0byA9IGV5ZS5hZGQoJihsb29rICogKG1heF9yZWFjaCArIGZvcndhcmQpKSk7Cg=="
+          printf %s "$P" | base64 -d > /tmp/fixes.patch
+          wc -c /tmp/fixes.patch
+          test -s /tmp/fixes.patch || { echo "PATCH PAYLOAD EMPTY - aborting"; exit 1; }
+          cd src
+          patch -p1 --batch --fuzz=0 < /tmp/fixes.patch
+          if ! grep -qF "0.458 * f64::from(lunge_level)" crates/pumpkin-core/src/item/items/spear.rs; then echo "CANARY MISS: lunge 0.458"; exit 1; fi
+          if ! grep -qF "let max_reach = max_reach.max(4.5)" crates/pumpkin-core/src/item/items/spear.rs; then echo "CANARY MISS: reach 4.5"; exit 1; fi
+          if ! grep -qF "has_lunge && elapsed" crates/pumpkin-core/src/item/items/spear.rs; then echo "CANARY MISS: lunge bypass"; exit 1; fi
+          echo "== 0.3.0 patch applied and verified =="
+
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Build
+        run: |
+          cd src
+          cargo build --release --bin pumpkin
+
+      - name: Show result
+        run: |
+          ls -lh src/target/release/pumpkin
+          sha256sum src/target/release/pumpkin
+
+      - name: Upload
+        uses: actions/upload-artifact@v4
+        with:
+          name: pumpkin-linux
+          path: src/target/release/pumpkin
