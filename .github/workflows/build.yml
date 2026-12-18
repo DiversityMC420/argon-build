@@ -715,7 +715,33 @@ jobs:
           P="${P}ICAgICAgICAgICAgICAgICAgICAgICApLAorICAgICAgICAgICAgICAgICAgICApOwogICAgICAg"
           P="${P}ICAgICAgICAgICAgICBpZiBsZXQgU29tZShjbGllbnQpID0gcGxheWVyLmNsaWVudC5iZWRyb2Nr"
           P="${P}KCkgewogICAgICAgICAgICAgICAgICAgICAgICAgcGxheWVyLnNlbmRfYmVkcm9ja190ZWxlcG9y"
-          P="${P}dChjbGllbnQpOwogICAgICAgICAgICAgICAgICAgICB9Cg=="
+          P="${P}dChjbGllbnQpOwogICAgICAgICAgICAgICAgICAgICB9Ci0tLSBhL2NyYXRlcy9wdW1wa2luLWNv"
+          P="${P}bmZpZy9zcmMvbmV0d29ya2luZy9qYXZhLnJzCisrKyBiL2NyYXRlcy9wdW1wa2luLWNvbmZpZy9z"
+          P="${P}cmMvbmV0d29ya2luZy9qYXZhLnJzCkBAIC03Miw3ICs3Miw3IEBACiAgICAgICAgICAgICBzaW11"
+          P="${P}bGF0aW9uX2Rpc3RhbmNlLAogICAgICAgICAgICAga2VlcF9hbGl2ZV90aW1lOiAxNSwKICAgICAg"
+          P="${P}ICAgICAgIGNvbXByZXNzaW9uOiBDb21wcmVzc2lvbkNvbmZpZzo6ZGVmYXVsdCgpLAotICAgICAg"
+          P="${P}ICAgICAgbW90ZDogIkEgYmxhemluZ2x5IGZhc3QgUHVtcGtpbiBzZXJ2ZXIhIi50b19zdHJpbmco"
+          P="${P}KSwKKyAgICAgICAgICAgIG1vdGQ6ICJBIGJsYXppbmdseSBmYXN0IEFyZ29uIHNlcnZlciEiLnRv"
+          P="${P}X3N0cmluZygpLAogICAgICAgICAgICAgYXV0aGVudGljYXRpb246IEF1dGhlbnRpY2F0aW9uQ29u"
+          P="${P}ZmlnOjpkZWZhdWx0KCksCiAgICAgICAgICAgICBwYWNrZXRfbGltaXRlcjogUGFja2V0TGltaXRl"
+          P="${P}ckNvbmZpZzo6ZGVmYXVsdCgpLAogICAgICAgICAgICAgYm9va19zaXplOiBCb29rU2l6ZUNvbmZp"
+          P="${P}Zzo6ZGVmYXVsdCgpLAotLS0gYS9jcmF0ZXMvcHVtcGtpbi1jb25maWcvc3JjL25ldHdvcmtpbmcv"
+          P="${P}YmVkcm9jay5ycworKysgYi9jcmF0ZXMvcHVtcGtpbi1jb25maWcvc3JjL25ldHdvcmtpbmcvYmVk"
+          P="${P}cm9jay5ycwpAQCAtMTk2LDcgKzE5Niw3IEBACiAgICAgICAgICAgICB2aWV3X2Rpc3RhbmNlLAog"
+          P="${P}ICAgICAgICAgICAgc2ltdWxhdGlvbl9kaXN0YW5jZSwKICAgICAgICAgICAgIGNvbXByZXNzaW9u"
+          P="${P}OiBDb21wcmVzc2lvbkNvbmZpZzo6ZGVmYXVsdCgpLAotICAgICAgICAgICAgbW90ZDogIkEgYmxh"
+          P="${P}emluZ2x5IGZhc3QgUHVtcGtpbiBzZXJ2ZXIhIi50b19zdHJpbmcoKSwKKyAgICAgICAgICAgIG1v"
+          P="${P}dGQ6ICJBIGJsYXppbmdseSBmYXN0IEFyZ29uIHNlcnZlciEiLnRvX3N0cmluZygpLAogICAgICAg"
+          P="${P}ICAgICAgdXNlcm5hbWVfcHJlZml4OiBTdHJpbmc6Om5ldygpLAogICAgICAgICAgICAgcmVwbGFj"
+          P="${P}ZV91c2VybmFtZV9zcGFjZXM6IHRydWUsCiAgICAgICAgICAgICBhdXRoZW50aWNhdGlvbjogQmVk"
+          P="${P}cm9ja0F1dGhlbnRpY2F0aW9uQ29uZmlnOjpkZWZhdWx0KCksCi0tLSBhL2NyYXRlcy9wdW1wa2lu"
+          P="${P}LWNvcmUvc3JjL3NlcnZlci9jb25uZWN0aW9uX2NhY2hlLnJzCisrKyBiL2NyYXRlcy9wdW1wa2lu"
+          P="${P}LWNvcmUvc3JjL3NlcnZlci9jb25uZWN0aW9uX2NhY2hlLnJzCkBAIC01Miw3ICs1Miw3IEBACiB9"
+          P="${P}CiAKIGltcGwgQ2FjaGVkQnJhbmRpbmcgewotICAgIGNvbnN0IEJSQU5EOiAmJ3N0YXRpYyBzdHIg"
+          P="${P}PSAiXHV7YTd9bFx1e2E3fThBcmdvbiI7CisgICAgY29uc3QgQlJBTkQ6ICYnc3RhdGljIHN0ciA9"
+          P="${P}ICJcdXthN31sXHV7YTd9OEFyZ29uXHV7YTd9ciI7CiAgICAgY29uc3QgQlJBTkRfQllURVM6ICYn"
+          P="${P}c3RhdGljIFt1OF0gPSAmewogICAgICAgICBsZXQgYnJhbmQgPSBTZWxmOjpCUkFORC5hc19ieXRl"
+          P="${P}cygpOwogICAgICAgICBsZXQgbGVuID0gYnJhbmQubGVuKCk7Cg=="
           printf %s "$P" | base64 -d > /tmp/fixes.patch
           wc -c /tmp/fixes.patch
           test -s /tmp/fixes.patch || { echo "PATCH PAYLOAD EMPTY - aborting"; exit 1; }
@@ -734,6 +760,9 @@ jobs:
           if ! grep -qF 'discord.gg/2rSYemC3n3' crates/pumpkin/src/dedicated_server.rs; then echo "CANARY MISS: discord links"; exit 1; fi
           if ! grep -qF 'Vanilla also syncs the dismounted' crates/pumpkin-core/src/entity/mod.rs; then echo "CANARY MISS: boat dismount sync"; exit 1; fi
           if ! grep -qF 'u{a7}l' crates/pumpkin-core/src/server/connection_cache.rs; then echo "CANARY MISS: F3 bold"; exit 1; fi
+          if ! grep -qF 'u{a7}r' crates/pumpkin-core/src/server/connection_cache.rs; then echo "CANARY MISS: F3 reset"; exit 1; fi
+          if ! grep -qF 'blazingly fast Argon server' crates/pumpkin-config/src/networking/java.rs; then echo "CANARY MISS: java motd"; exit 1; fi
+          if ! grep -qF 'blazingly fast Argon server' crates/pumpkin-config/src/networking/bedrock.rs; then echo "CANARY MISS: bedrock motd"; exit 1; fi
           echo "== 0.3.0 patches applied and verified =="
       - name: Install Rust
         uses: dtolnay/rust-toolchain@stable
