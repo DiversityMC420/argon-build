@@ -726,7 +726,7 @@ jobs:
           if ! grep -qF "pub async fn resolve_offline_profile" crates/pumpkin-core/src/net/authentication.rs; then echo "CANARY MISS: premium profile resolve"; exit 1; fi
           if ! grep -qF 'starts_with("pumpkin:")' crates/pumpkin-core/src/data/datapack/mod.rs; then echo "CANARY MISS: test registry filter"; exit 1; fi
           if ! grep -qF "has_forwarding" crates/pumpkin-core/src/net/java/login/login_start.rs; then echo "CANARY MISS: forwarding detect"; exit 1; fi
-          if ! grep -qF 'str = "Argon";' crates/pumpkin-core/src/server/connection_cache.rs; then echo "CANARY MISS: F3 brand"; exit 1; fi
+          if ! grep -qF "8Argon" crates/pumpkin-core/src/server/connection_cache.rs; then echo "CANARY MISS: F3 brand"; exit 1; fi
           if ! grep -qF '"Argon has encountered a panic!"' crates/pumpkin-core/src/crash.rs; then echo "CANARY MISS: crash message"; exit 1; fi
           if ! grep -qF 'Argon is currently under heavy development!' crates/pumpkin/src/dedicated_server.rs; then echo "CANARY MISS: dev warning"; exit 1; fi
           if ! grep -qF 'Argon %s' assets/translations/en_us.json; then echo "CANARY MISS: version translation"; exit 1; fi
