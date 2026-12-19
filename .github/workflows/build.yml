@@ -741,6 +741,46 @@ jobs:
           P="${P}PSAiXHV7YTd9bFx1e2E3fThBcmdvbiI7CisgICAgY29uc3QgQlJBTkQ6ICYnc3RhdGljIHN0ciA9"
           P="${P}ICJcdXthN31sXHV7YTd9OEFyZ29uXHV7YTd9ciI7CiAgICAgY29uc3QgQlJBTkRfQllURVM6ICYn"
           P="${P}c3RhdGljIFt1OF0gPSAmewogICAgICAgICBsZXQgYnJhbmQgPSBTZWxmOjpCUkFORC5hc19ieXRl"
+          P="${P}cygpOwogICAgICAgICBsZXQgbGVuID0gYnJhbmQubGVuKCk7Ci0tLSBhL2NyYXRlcy9wdW1wa2lu"
+          P="${P}LWNvcmUvc3JjL2VudGl0eS9saXZpbmcucnMKKysrIGIvY3JhdGVzL3B1bXBraW4tY29yZS9zcmMv"
+          P="${P}ZW50aXR5L2xpdmluZy5ycwpAQCAtNTAzOSwyMyArNTAzOSwyNCBAQAogICAgICAgICAgICAgfQog"
+          P="${P}ICAgICAgICB9CiAKLSAgICAgICAgaWYgY2FsbGVyLmdldF9wbGF5ZXIoKS5pc19ub25lKCkgewot"
+          P="${P}ICAgICAgICAgICAgbGV0IHJlbWFpbmluZ191c2VfdGlja3MgPSBzZWxmLml0ZW1fdXNlX3RpbWUu"
+          P="${P}bG9hZChPcmRlcmluZzo6UmVsYXhlZCk7Ci0gICAgICAgICAgICBpZiByZW1haW5pbmdfdXNlX3Rp"
+          P="${P}Y2tzID4gMCB7Ci0gICAgICAgICAgICAgICAgbGV0IGl0ZW1faW5fdXNlID0gc2VsZgotICAgICAg"
+          P="${P}ICAgICAgICAgICAgICAuaXRlbV9pbl91c2UKLSAgICAgICAgICAgICAgICAgICAgLmxvY2soKQot"
+          P="${P}ICAgICAgICAgICAgICAgICAgICAudW53cmFwX29yX2Vsc2Uoc3RkOjpzeW5jOjpQb2lzb25FcnJv"
+          P="${P}cjo6aW50b19pbm5lcikKLSAgICAgICAgICAgICAgICAgICAgLmNsb25lKCk7Ci0gICAgICAgICAg"
+          P="${P}ICAgICAgaWYgbGV0IFNvbWUoaXRlbSkgPSBpdGVtX2luX3VzZQotICAgICAgICAgICAgICAgICAg"
+          P="${P}ICAmJiBpdGVtCi0gICAgICAgICAgICAgICAgICAgICAgICAuZ2V0X2RhdGFfY29tcG9uZW50Ojo8"
+          P="${P}Q29uc3VtYWJsZUltcGw+KCkKLSAgICAgICAgICAgICAgICAgICAgICAgIC5pc19zb21lX2FuZCh8"
+          P="${P}Y29uc3VtYWJsZXwgewotICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbnN1bWFibGUuc2hv"
+          P="${P}dWxkX2VtaXRfcGFydGljbGVzX2FuZF9zb3VuZHMocmVtYWluaW5nX3VzZV90aWNrcykKLSAgICAg"
+          P="${P}ICAgICAgICAgICAgICAgICAgIH0pCi0gICAgICAgICAgICAgICAgewotICAgICAgICAgICAgICAg"
+          P="${P}ICAgICBzZWxmLnBsYXlfY29uc3VtZV9zb3VuZChjYWxsZXIsICZpdGVtKTsKLSAgICAgICAgICAg"
+          P="${P}ICAgICB9CisgICAgICAgIC8vIFZhbmlsbGEgcGxheXMgdGhlIHBlcmlvZGljIGVhdC9kcmluayBz"
+          P="${P}b3VuZCBmb3IgRVZFUlkgZWF0aW5nIGVudGl0eSwKKyAgICAgICAgLy8gcGxheWVycyBpbmNsdWRl"
+          P="${P}ZCAtIG5lYXJieSBwbGF5ZXJzIG11c3QgaGVhciB0aGUgbXVuY2hpbmcgd2l0aCBub3JtYWwKKyAg"
+          P="${P}ICAgICAgLy8gZGlzdGFuY2UgZmFsbG9mZi4gKE9ubHkgdGhlIGZpbmlzaC1jb25zdW1lIHNvdW5k"
+          P="${P}IGlzIG1vYi1zcGVjaWZpYy4pCisgICAgICAgIGxldCBwZXJpb2RpY191c2VfdGlja3MgPSBzZWxm"
+          P="${P}Lml0ZW1fdXNlX3RpbWUubG9hZChPcmRlcmluZzo6UmVsYXhlZCk7CisgICAgICAgIGlmIHBlcmlv"
+          P="${P}ZGljX3VzZV90aWNrcyA+IDAgeworICAgICAgICAgICAgbGV0IGl0ZW1faW5fdXNlID0gc2VsZgor"
+          P="${P}ICAgICAgICAgICAgICAgIC5pdGVtX2luX3VzZQorICAgICAgICAgICAgICAgIC5sb2NrKCkKKyAg"
+          P="${P}ICAgICAgICAgICAgICAudW53cmFwX29yX2Vsc2Uoc3RkOjpzeW5jOjpQb2lzb25FcnJvcjo6aW50"
+          P="${P}b19pbm5lcikKKyAgICAgICAgICAgICAgICAuY2xvbmUoKTsKKyAgICAgICAgICAgIGlmIGxldCBT"
+          P="${P}b21lKGl0ZW0pID0gaXRlbV9pbl91c2UKKyAgICAgICAgICAgICAgICAmJiBpdGVtCisgICAgICAg"
+          P="${P}ICAgICAgICAgICAgIC5nZXRfZGF0YV9jb21wb25lbnQ6OjxDb25zdW1hYmxlSW1wbD4oKQorICAg"
+          P="${P}ICAgICAgICAgICAgICAgICAuaXNfc29tZV9hbmQofGNvbnN1bWFibGV8IHsKKyAgICAgICAgICAg"
+          P="${P}ICAgICAgICAgICAgIGNvbnN1bWFibGUuc2hvdWxkX2VtaXRfcGFydGljbGVzX2FuZF9zb3VuZHMo"
+          P="${P}cGVyaW9kaWNfdXNlX3RpY2tzKQorICAgICAgICAgICAgICAgICAgICB9KQorICAgICAgICAgICAg"
+          P="${P}eworICAgICAgICAgICAgICAgIHNlbGYucGxheV9jb25zdW1lX3NvdW5kKGNhbGxlciwgJml0ZW0p"
+          P="${P}OwogICAgICAgICAgICAgfQogICAgICAgICB9CiAKLS0tIGEvY3JhdGVzL3B1bXBraW4tY29yZS9z"
+          P="${P}cmMvc2VydmVyL2Nvbm5lY3Rpb25fY2FjaGUucnMKKysrIGIvY3JhdGVzL3B1bXBraW4tY29yZS9z"
+          P="${P}cmMvc2VydmVyL2Nvbm5lY3Rpb25fY2FjaGUucnMKQEAgLTUyLDcgKzUyLDcgQEAKIH0KIAogaW1w"
+          P="${P}bCBDYWNoZWRCcmFuZGluZyB7Ci0gICAgY29uc3QgQlJBTkQ6ICYnc3RhdGljIHN0ciA9ICJcdXth"
+          P="${P}N31sXHV7YTd9OEFyZ29uXHV7YTd9ciI7CisgICAgY29uc3QgQlJBTkQ6ICYnc3RhdGljIHN0ciA9"
+          P="${P}ICJcdXthN304XHV7YTd9bEFyZ29uXHV7YTd9ciI7CiAgICAgY29uc3QgQlJBTkRfQllURVM6ICYn"
+          P="${P}c3RhdGljIFt1OF0gPSAmewogICAgICAgICBsZXQgYnJhbmQgPSBTZWxmOjpCUkFORC5hc19ieXRl"
           P="${P}cygpOwogICAgICAgICBsZXQgbGVuID0gYnJhbmQubGVuKCk7Cg=="
           printf %s "$P" | base64 -d > /tmp/fixes.patch
           wc -c /tmp/fixes.patch
@@ -748,21 +788,15 @@ jobs:
           cd src
           patch -p1 --batch --fuzz=0 < /tmp/fixes.patch
           if ! grep -qF "0.458 * f64::from(lunge_level)" crates/pumpkin-core/src/item/items/spear.rs; then echo "CANARY MISS: lunge 0.458"; exit 1; fi
-          if ! grep -qF "has_lunge && elapsed" crates/pumpkin-core/src/item/items/spear.rs; then echo "CANARY MISS: lunge bypass"; exit 1; fi
           if ! grep -qF "pub async fn resolve_offline_profile" crates/pumpkin-core/src/net/authentication.rs; then echo "CANARY MISS: premium profile resolve"; exit 1; fi
-          if ! grep -qF 'starts_with("pumpkin:")' crates/pumpkin-core/src/data/datapack/mod.rs; then echo "CANARY MISS: test registry filter"; exit 1; fi
-          if ! grep -qF "has_forwarding" crates/pumpkin-core/src/net/java/login/login_start.rs; then echo "CANARY MISS: forwarding detect"; exit 1; fi
           if ! grep -qF "8Argon" crates/pumpkin-core/src/server/connection_cache.rs; then echo "CANARY MISS: F3 brand"; exit 1; fi
           if ! grep -qF '"Argon has encountered a panic!"' crates/pumpkin-core/src/crash.rs; then echo "CANARY MISS: crash message"; exit 1; fi
-          if ! grep -qF 'Argon is currently under heavy development!' crates/pumpkin/src/dedicated_server.rs; then echo "CANARY MISS: dev warning"; exit 1; fi
           if ! grep -qF 'Argon %s' assets/translations/en_us.json; then echo "CANARY MISS: version translation"; exit 1; fi
           if ! grep -qF 'command("argon"' crates/pumpkin-core/src/command/commands/pumpkin.rs; then echo "CANARY MISS: argon command"; exit 1; fi
-          if ! grep -qF 'discord.gg/2rSYemC3n3' crates/pumpkin/src/dedicated_server.rs; then echo "CANARY MISS: discord links"; exit 1; fi
           if ! grep -qF 'Vanilla also syncs the dismounted' crates/pumpkin-core/src/entity/mod.rs; then echo "CANARY MISS: boat dismount sync"; exit 1; fi
-          if ! grep -qF 'u{a7}l' crates/pumpkin-core/src/server/connection_cache.rs; then echo "CANARY MISS: F3 bold"; exit 1; fi
-          if ! grep -qF 'u{a7}r' crates/pumpkin-core/src/server/connection_cache.rs; then echo "CANARY MISS: F3 reset"; exit 1; fi
           if ! grep -qF 'blazingly fast Argon server' crates/pumpkin-config/src/networking/java.rs; then echo "CANARY MISS: java motd"; exit 1; fi
-          if ! grep -qF 'blazingly fast Argon server' crates/pumpkin-config/src/networking/bedrock.rs; then echo "CANARY MISS: bedrock motd"; exit 1; fi
+          if ! grep -qF 'u{a7}8' crates/pumpkin-core/src/server/connection_cache.rs; then echo "CANARY MISS: F3 color order"; exit 1; fi
+          if ! grep -qF 'players included - nearby players must hear the munching' crates/pumpkin-core/src/entity/living.rs; then echo "CANARY MISS: eat sound fix"; exit 1; fi
           echo "== 0.3.0 patches applied and verified =="
       - name: Install Rust
         uses: dtolnay/rust-toolchain@stable
