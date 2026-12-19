@@ -789,7 +789,7 @@ jobs:
           patch -p1 --batch --fuzz=0 < /tmp/fixes.patch
           if ! grep -qF "0.458 * f64::from(lunge_level)" crates/pumpkin-core/src/item/items/spear.rs; then echo "CANARY MISS: lunge 0.458"; exit 1; fi
           if ! grep -qF "pub async fn resolve_offline_profile" crates/pumpkin-core/src/net/authentication.rs; then echo "CANARY MISS: premium profile resolve"; exit 1; fi
-          if ! grep -qF "8Argon" crates/pumpkin-core/src/server/connection_cache.rs; then echo "CANARY MISS: F3 brand"; exit 1; fi
+          if ! grep -qF "lArgon" crates/pumpkin-core/src/server/connection_cache.rs; then echo "CANARY MISS: F3 brand"; exit 1; fi
           if ! grep -qF '"Argon has encountered a panic!"' crates/pumpkin-core/src/crash.rs; then echo "CANARY MISS: crash message"; exit 1; fi
           if ! grep -qF 'Argon %s' assets/translations/en_us.json; then echo "CANARY MISS: version translation"; exit 1; fi
           if ! grep -qF 'command("argon"' crates/pumpkin-core/src/command/commands/pumpkin.rs; then echo "CANARY MISS: argon command"; exit 1; fi
