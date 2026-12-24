@@ -21,7 +21,7 @@ jobs:
 
       - name: Show result
         run: |
-          ls -lh src/target/release/loadbot.exe
+          Get-Item src/target/release/loadbot.exe | Select-Object Name,Length
           (Get-FileHash src/target/release/loadbot.exe -Algorithm SHA256).Hash
 
       - name: Upload
